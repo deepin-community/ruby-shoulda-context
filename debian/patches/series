@@ -2,3 +2,6 @@ remove-git-in-gemspec.patch
 remove-appraisal.patch
 remove-warnings-logger.patch
 remove-snowglobe.patch
+0005-Drop-build-dependency-on-pry-byebug.patch
+0006-Ruby3.3-fix-File.exists-to-File.exist.patch
+0007-fix-tests-to-work-against-installed-package.patch

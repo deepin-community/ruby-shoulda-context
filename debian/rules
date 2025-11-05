@@ -1,6 +1,7 @@
 #!/usr/bin/make -f
 
-#export DH_RUBY_IGNORE_TESTS=all
+export GEM2DEB_TEST_RUNNER = --check-dependencies
+export DH_RUBY = --gem-install
 
 %:
 	dh $@ --buildsystem=ruby --with ruby

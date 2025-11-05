@@ -1,3 +1,36 @@
+ruby-shoulda-context (2.0.0-4) unstable; urgency=medium
+
+  * Team upload
+  * Add patch 0007-fix-tests-to-work-against-installed-package.patch.
+    Closes: #1104036
+
+ -- Lucas Nussbaum <lucas@debian.org>  Thu, 24 Apr 2025 20:36:35 +0200
+
+ruby-shoulda-context (2.0.0-3) unstable; urgency=medium
+
+  * Team upload
+
+  [ Debian Janitor ]
+  * Update watch file format version to 4.
+  * Bump debhelper from old 12 to 13.
+  * Remove constraints unnecessary since buster:
+    + Build-Depends: Drop versioned constraint on ruby-mocha.
+
+  [ Andreas Tille ]
+  * Point watch file to gemwatch.debian.net
+  * Standards-Version: 4.7.2 (routine-update)
+  * Reorder sequence of d/control fields by cme (routine-update)
+
+  [ Lucas Nussbaum ]
+  * Drop build-dependency on pry-byebug
+    + Add patch debian/patches/0005-Drop-build-dependency-on-pry-byebug.patch
+    + Closes: #1054740
+  * Fix Ruby3.3 compatibility issue in test suite.
+    + Add patch 0006-Ruby3.3-fix-File.exists-to-File.exist.patch
+  * Refresh packaging using dh-make-ruby
+
+ -- Lucas Nussbaum <lucas@debian.org>  Thu, 24 Apr 2025 20:33:05 +0200
+
 ruby-shoulda-context (2.0.0-2) unstable; urgency=medium
 
   [ Cédric Boutillier ]

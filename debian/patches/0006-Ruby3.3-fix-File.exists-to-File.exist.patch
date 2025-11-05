@@ -1,0 +1,21 @@
+From: Lucas Nussbaum <lucas@debian.org>
+Date: Sat, 19 Apr 2025 06:46:07 +0200
+Subject: Ruby3.3 fix: File.exists? to File.exist?
+
+---
+ exe/convert_to_should_syntax | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/exe/convert_to_should_syntax b/exe/convert_to_should_syntax
+index d1264d0..ebdda98 100755
+--- a/exe/convert_to_should_syntax
++++ b/exe/convert_to_should_syntax
+@@ -31,7 +31,7 @@ usage("Temp directory '#{TMP}' is not valid. Set TMPDIR environment variable to
+ 
+ file = ARGV.shift
+ tmpfile = File.join(TMP, File.basename(file))
+-usage("File '#{file}' doesn't exist") unless File.exists?(file)
++usage("File '#{file}' doesn't exist") unless File.exist?(file)
+ 
+ FileUtils.cp(file, tmpfile)
+ contents = File.read(tmpfile)
